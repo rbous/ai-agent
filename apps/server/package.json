@@ -1,0 +1,19 @@
+{
+  "name": "@mini-rube/server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot src/index.ts",
+    "start": "bun src/index.ts"
+  },
+  "dependencies": {
+    "@mini-rube/agent": "*",
+    "@mini-rube/bulk-jobs": "*",
+    "@mini-rube/composio": "*",
+    "@mini-rube/executor": "*",
+    "@mini-rube/tool-router": "*",
+    "@ai-sdk/openai": "^1",
+    "ai": "^4"
+  }
+}

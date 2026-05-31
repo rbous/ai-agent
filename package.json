@@ -1,0 +1,16 @@
+{
+  "name": "mini-rube-v2",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "bun --hot apps/server/src/index.ts & bun --cwd apps/web vite",
+    "server": "bun --hot apps/server/src/index.ts",
+    "web": "bun --cwd apps/web vite",
+    "typecheck": "bash scripts/typecheck.sh"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  }
+}
